@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VIKSHA — Code Clash | RV University SoCSE</title>
+
+  <!-- Google Font (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+  <!-- Theme toggle (checkbox) placed before .page to allow sibling selector -->
+  <input type="checkbox" id="theme-toggle" aria-hidden="true" />
+  <div class="page" role="main" aria-live="polite">
+
+    <!-- Top bar -->
+    <header class="topbar">
+      <div class="brand" aria-hidden="false">
+        <div class="logo" aria-hidden="true">RV</div>
+        <div>
+          <h1>RV UNIVERSITY</h1>
+          <p>School Of Computer Science &amp; Engineering — Kalpavikas</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <label for="theme-toggle" class="theme-label" title="Toggle eye-protecting mode (dark)">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span style="font-size:13px;color:var(--muted);font-weight:600">Eye Mode</span>
+        </label>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="event-title">
+      <div class="lead">
+        <div class="org">Presented by SoCSE</div>
+        <h2 id="event-title" class="title">VIKSHA — <span style="color:var(--rose-red)">Code Clash</span></h2>
+        <p class="subtitle">ICPC Style Coding Contest — Crack 8 questions in 3 hrs. 2–3 members per team. Open to 1st to 4th year students.</p>
+        <p class="tagline">Kalpavikas — Where Ideas grow</p>
+
+        <div style="display:flex;gap:12px;align-items:center;margin-top:14px;">
+          <a class="btn btn-register" href="mailto:organizers@rvuniversity.edu?subject=VIKSHA%20Registration" title="Register via email">
+            Register @ ₹99
+          </a>
+          <a class="btn btn-outline" href="#details" title="Event Details">Event Details</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Event quick info">
+        <b>ICPC Style Coding Contest</b>
+        <p class="muted">Prize Pool of ₹4500 • Digital certificates for all participants</p>
+
+        <div class="big-cta" style="margin-top:6px">
+          <div>
+            <div style="font-size:12px;color:var(--muted)">Date</div>
+            <div style="font-weight:800;font-size:16px;color:var(--tekhelet)">11th October, 2025</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:6px">Time</div>
+            <div style="font-weight:800;font-size:15px;color:var(--tekhelet)">11 A.M. to 2 P.M.</div>
+          </div>
+        </div>
+
+        <div style="margin-top:8px;">
+          <div style="font-size:12px;color:var(--muted)">Venue</div>
+          <div style="font-weight:700;color:var(--amaranth-purple)">C Block 503, 504</div>
+        </div>
+
+      </aside>
+    </section>
+
+    <!-- Main content -->
+    <main class="grid">
+      <!-- Left: details -->
+      <section class="card" id="details" aria-labelledby="details-heading">
+        <h2 id="details-heading">Event Overview</h2>
+        <p class="muted">VIKSHA — Code Clash is an ICPC-style competitive programming contest hosted by RV University, School of Computer Science &amp; Engineering (SoCSE). Teams of 2–3 members will solve 8 problems within 3 hours. Registrations at ₹99 only. All participants will receive digital certificates.</p>
+
+        <div class="info-grid" style="margin-top:14px;">
+          <div class="info-item">
+            <b>Team</b>
+            <span>2–3 members</span>
+          </div>
+          <div class="info-item">
+            <b>Eligibility</b>
+            <span>1st year to 4th year students</span>
+          </div>
+          <div class="info-item">
+            <b>Duration</b>
+            <span>3 hours (8 problems)</span>
+          </div>
+          <div class="info-item">
+            <b>Registration</b>
+            <span>₹99 per team (digital certificate included)</span>
+          </div>
+        </div>
+
+        <h2 style="margin-top:18px">Prize Distribution</h2>
+        <div class="prizes">
+          <div class="prize"><div class="label">Winner</div><div class="amount">₹2000</div></div>
+          <div class="prize"><div class="label">1st Runner Up</div><div class="amount">₹1500</div></div>
+          <div class="prize"><div class="label">2nd Runner Up</div><div class="amount">₹1000</div></div>
+        </div>
+
+        <h2 style="margin-top:18px">Important Notes</h2>
+        <ul class="bullets">
+          <li>Crack 8 questions in 3 hours — standard ICPC style rules apply.</li>
+          <li>Teams must maintain honesty and follow contest guidelines given at time of event.</li>
+          <li>Digital certificates will be sent after the contest to registered email IDs.</li>
+          <li>Winners will be announced at the venue shortly after evaluation completes.</li>
+        </ul>
+
+        <h2 style="margin-top:18px">How to Register</h2>
+        <p class="muted">Send an email to <strong>organizers@rvuniversity.edu</strong> with subject line <em>"VIKSHA Registration"</em> and include team member names, year, and contact number. Or click the register button above to compose a registration mail directly.</p>
+
+        <h2 style="margin-top:18px">Contact</h2>
+        <p class="muted">For queries, reach the SoCSE coordinators at <strong>+91 98765 43210</strong> or email <strong>so.cse@rvuniversity.edu</strong>.</p>
+      </section>
+
+      <!-- Right: quick info -->
+      <aside class="sticky">
+        <div class="meta card" aria-label="Quick facts">
+          <div class="meta-item">
+            <b>Event</b>
+            <p>VIKSHA — Code Clash</p>
+          </div>
+          <div class="meta-item">
+            <b>Date &amp; Time</b>
+            <p>11th October, 2025 — 11 A.M. to 2 P.M.</p>
+          </div>
+          <div class="meta-item">
+            <b>Venue</b>
+            <p>C Block 503, 504</p>
+          </div>
+          <div class="meta-item">
+            <b>Fee</b>
+            <p>₹99 per team</p>
+          </div>
+        </div>
+
+        <div class="card" aria-label="Call to action">
+          <h2 style="margin-bottom:8px">Ready to Compete?</h2>
+          <p class="muted" style="margin:0 0 12px">Register now to secure your slot — limited seats.</p>
+          <a class="btn btn-register" href="mailto:organizers@rvuniversity.edu?subject=VIKSHA%20Registration" title="Register via email">Register @ ₹99</a>
+        </div>
+
+        <div class="card" aria-label="Rules summary">
+          <h2 style="margin-bottom:8px">Quick Rules</h2>
+          <ul class="bullets" style="margin:0">
+            <li>2–3 members per team</li>
+            <li>8 problems, 3 hours</li>
+            <li>No external contest accounts required (details shared onsite)</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>RV UNIVERSITY — School Of Computer Science &amp; Engineering • Kalpavikas</div>
+      <div style="margin-top:6px;color:var(--muted)">Presented by SoCSE • VIKSHA — Code Clash • © 2025</div>
+    </footer>
+
+  </div>
+</body>
+</html>

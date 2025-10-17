@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIKSHA - Code Clash | RV University</title>
+    <link rel="stylesheet" href="ecss.css">
+
+</head>
+
+<body>
+    <button class="theme-toggle" onclick="toggleTheme()">👁️ Eye Protection Mode</button>
+
+    <header>
+        <div class="header-content">
+            <h1 class="university-name">RV UNIVERSITY</h1>
+            <p class="school-name">School Of Computer Science & Engineering</p>
+            <p class="tagline">Kalpavikas - Where Ideas Grow</p>
+            <p class="presented-by">Presented by SoCSE</p>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>VIKSHA</h1>
+        <h2>Code Clash</h2>
+        <p>ICPC Style Coding Contest</p>
+        <div class="prize-highlight">Prize Pool of ₹4500</div>
+    </section>
+
+    <div class="container">
+        <section class="section">
+            <h2 class="section-title">Event Details</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3><span class="icon">💰</span> Registration Fee</h3>
+                    <p>₹99 only per team</p>
+                </div>
+                <div class="info-card">
+                    <h3><span class="icon">⏱️</span> Duration</h3>
+                    <p>Crack 8 questions in 3 hours</p>
+                </div>
+                <div class="info-card">
+                    <h3><span class="icon">👥</span> Team Size</h3>
+                    <p>2 to 3 Members per Team</p>
+                </div>
+                <div class="info-card">
+                    <h3><span class="icon">🎓</span> Eligibility</h3>
+                    <p>Open to 1st year to 4th year Students</p>
+                </div>
+                <div class="info-card">
+                    <h3><span class="icon">🏆</span> Certificates</h3>
+                    <p>Digital certificates for all participants and Winners</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Prizes</h2>
+            <div class="prize-grid">
+                <div class="prize-card">
+                    <h3>🥇 Winner</h3>
+                    <div class="amount">₹2000</div>
+                </div>
+                <div class="prize-card">
+                    <h3>🥈 1st Runner Up</h3>
+                    <div class="amount">₹1500</div>
+                </div>
+                <div class="prize-card">
+                    <h3>🥉 2nd Runner Up</h3>
+                    <div class="amount">₹1000</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Venue & Timing</h2>
+            <div class="venue-info">
+                <h3>📍 Location</h3>
+                <p class="highlight">C Block 503, 504</p>
+                <h3 style="margin-top: 30px;">📅 Date & Time</h3>
+                <p class="highlight">11th October, 2025</p>
+                <p class="highlight">11 A.M TO 2 P.M</p>
+            </div>
+        </section>
+
+        <div class="cta-section">
+            <a href="#" class="cta-button"
+                onclick="alert('Registration form would be linked here!'); return false;">Register Now</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 RV University - School of Computer Science & Engineering</p>
+        <p>VIKSHA Code Clash Event</p>
+    </footer>
+
+    <script>
+        function toggleTheme() {
+            const body = document.body;
+            const button = document.querySelector('.theme-toggle');
+
+            body.classList.toggle('dark-mode');
+
+            if (body.classList.contains('dark-mode')) {
+                button.innerHTML = '☀️ Light Mode';
+            } else {
+                button.innerHTML = '👁️ Eye Protection Mode';
+            }
+        }
+
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        window.addEventListener('load', () => {
+            document.querySelectorAll('.info-card, .prize-card').forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = `all 0.6s ease ${index * 0.1}s`;
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+
+</html>
